@@ -88,6 +88,7 @@
 | AGN_016 | agency_phone suspect ou factice | INFO | Quality |
 | AGN_017 | agency_lang incohérent entre agences | FAIBLE | Interop |
 | AGN_018 | agency_id vide dans un flux à agence unique | INFO | Quality |
+| AGN_019 | agency_timezone éloigné de l’emplacement des arrêts | FAIBLE | Quality |
 
 ## STP — Arrêts
 
@@ -135,39 +136,8 @@
 | STP_045 | platform_code sans parent_station | INFO | Quality |
 | STP_046 | Arrêt sans parent_station juste à côté d’une station | FAIBLE | Quality |
 | STP_047 | Deux enregistrements de station pour le même lieu | FAIBLE | Quality |
+| STP_049 | Fuseau horaire d’arrêt ignoré (hérite d’un autre fuseau de la station) | FAIBLE | Quality |
+| STP_050 | Passage à l’arrêt sans montée ni descente | INFO | Quality |
 | STP_041 | Le nom de l’arrêt enfant ne reprend pas celui de la station parente | FAIBLE | Quality |
 | STP_042 | stop_url invalide | FAIBLE | Spec |
 | STP_043 | stop_access utilisé dans un contexte interdit | MOYENNE | Spec |
-
-## RTS — Lignes
-
-| Règle | Titre | Gravité | Classe |
-|---|---|---|---|
-| RTS_001 | route_id en double | CRITIQUE | Spec |
-| RTS_002 | agency_id introuvable | CRITIQUE | Spec |
-| RTS_003 | route_short_name et route_long_name tous deux manquants | CRITIQUE | Spec |
-| RTS_004 | route_type manquant ou invalide | CRITIQUE | Spec |
-| RTS_005 | route_url invalide | MOYENNE | Spec |
-| RTS_006 | route_color n’est pas une couleur hexadécimale valide | MOYENNE | Spec |
-| RTS_007 | route_text_color n’est pas une couleur hexadécimale valide | MOYENNE | Spec |
-| RTS_008 | Contraste insuffisant entre la couleur de la ligne et celle du texte | MOYENNE | Quality |
-| RTS_010 | route_short_name trop long | FAIBLE | Quality |
-| RTS_011 | route_long_name trop long | INFO | Quality |
-| RTS_012 | Ligne sans aucune course | MOYENNE | Quality |
-| RTS_013 | continuous_pickup invalide | FAIBLE | Spec |
-| RTS_016 | Ligne sans aucun jour de service actif | FAIBLE | Quality |
-| RTS_017 | Ligne sans tracé défini | INFO | Quality |
-| RTS_018 | continuous_drop_off invalide | FAIBLE | Spec |
-| RTS_019 | Nom de ligne en double | MOYENNE | Quality |
-| RTS_020 | La ligne et l’agence partagent la même URL | INFO | Quality |
-| RTS_021 | route_short_name dépasse la limite Google Transit (6 caractères) | FAIBLE | Quality |
-| RTS_022 | route_long_name contient route_short_name | FAIBLE | Quality |
-| RTS_023 | route_desc reprend un nom de ligne | INFO | Quality |
-| RTS_024 | cemv_support invalide (ligne) | FAIBLE | Spec |
-| RTS_025 | agency_id vide dans routes.txt (recommandé) | INFO | Quality |
-| RTS_026 | Nom court de ligne en double | INFO | Quality |
-| RTS_027 | Nom long de ligne en double | INFO | Quality |
-| RTS_028 | continuous_pickup/drop_off interdits sur une ligne Flex | ÉLEVÉE | Spec |
-| RTS_029 | route_sort_order invalide | FAIBLE | Spec |
-| RTS_030 | route_type utilise une valeur étendue hors de l’énumération principale | FAIBLE | Interop |
-| RTS_031 | route_id manquant | CRITIQUE | Spec |

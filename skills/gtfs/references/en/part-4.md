@@ -1,3 +1,27 @@
+## FIN — Feed Info
+
+| Rule | Title | Severity | Class |
+|---|---|---|---|
+| FIN_001 | feed_publisher_name missing | CRITICAL | Spec |
+| FIN_002 | feed_publisher_url missing or invalid | CRITICAL | Spec |
+| FIN_003 | feed_lang missing | CRITICAL | Spec |
+| FIN_004 | default_lang invalid | MEDIUM | Spec |
+| FIN_005 | feed_start_date invalid | MEDIUM | Spec |
+| FIN_006 | feed_end_date invalid or past | HIGH | Spec |
+| FIN_007 | feed_version missing | LOW | Quality |
+| FIN_008 | feed_contact_email invalid | LOW | Spec |
+| FIN_009 | feed_contact_url invalid | LOW | Spec |
+| FIN_010 | Feed validity expired | HIGH | Analytics |
+| FIN_012 | feed_start_date is after feed_end_date | LOW | Spec |
+| FIN_013 | fare_attributes.agency_id recommended but missing | INFO | Quality |
+| FIN_014 | Feed validity dates (feed_start_date/feed_end_date) missing | LOW | Quality |
+| FIN_015 | Multiple feed_info records | MEDIUM | Quality |
+| FIN_016 | feed_start_date in the future (feed not yet active) | LOW | Quality |
+| FIN_017 | Feed expires in the very distant future | INFO | Quality |
+| FIN_018 | Both feed_contact_email and feed_contact_url missing | LOW | Quality |
+| FIN_019 | Feed validity expires within 7 days | LOW | Quality |
+| FIN_020 | Feed validity window shorter than 7 days | INFO | Quality |
+
 ## TRN — Translations
 
 | Rule | Title | Severity | Class |
@@ -159,41 +183,3 @@
 | VAT_006 | Service density imbalance — single route accounts for large proportion of feed trips | INFO | Analytics |
 | VAT_007 | Terminal transfer missing — another route serves the terminus but no transfer defined | INFO | Analytics |
 | VAT_008 | Same shape used by more than 30% of routes | INFO | Analytics |
-
-## JPN
-
-| Rule | Title | Severity | Class |
-|---|---|---|---|
-| JPN_001 | GTFS-JP: stop name missing kana (ja-Hrkt) reading | MEDIUM | Quality |
-| JPN_002 | GTFS-JP: jp_office_id not defined in office_jp.txt | HIGH | Interop |
-| JPN_003 | GTFS-JP: agency_jp agency_id not defined in agency.txt | HIGH | Interop |
-| JPN_004 | GTFS-JP: translations.txt missing | HIGH | Interop |
-| JPN_005 | GTFS-JP: office_jp office_name empty | HIGH | Interop |
-| JPN_006 | GTFS-JP: fare files missing | MEDIUM | Quality |
-| JPN_007 | GTFS-JP: feed_info.txt missing | MEDIUM | Quality |
-| JPN_008 | GTFS-JP: route_long_name kana reading missing | MEDIUM | Quality |
-| JPN_009 | GTFS-JP: trip_headsign kana reading missing | MEDIUM | Quality |
-| JPN_010 | GTFS-JP: agency_name kana reading missing | MEDIUM | Quality |
-| JPN_011 | GTFS-JP: agency_id required even with one agency | HIGH | Interop |
-| JPN_012 | GTFS-JP: agency_jp agency_id missing | HIGH | Interop |
-| JPN_013 | GTFS-JP: agency_zip_number format invalid | MEDIUM | Quality |
-| JPN_014 | GTFS-JP: office_jp office_id missing or duplicated | HIGH | Interop |
-| JPN_015 | GTFS-JP legacy: routes_jp route_id invalid | HIGH | Interop |
-| JPN_016 | GTFS-JP: pattern_jp or legacy routes_jp route_update_date invalid | MEDIUM | Quality |
-| JPN_017 | GTFS-JP: jp_pattern_id missing or duplicated | HIGH | Interop |
-| JPN_018 | GTFS-JP: jp_pattern_id undefined | HIGH | Interop |
-| JPN_019 | GTFS-JP: kana translation reference invalid | MEDIUM | Interop |
-| JPN_020 | GTFS-JP: office contact format suspicious | MEDIUM | Quality |
-| JPN_021 | GTFS-JP: kana translation inconsistent | MEDIUM | Quality |
-| JPN_022 | GTFS-JP v4: required core field missing | MEDIUM | Interop |
-| JPN_023 | GTFS-JP: feed_lang is not ja | HIGH | Interop |
-| JPN_024 | GTFS-JP: agency_lang is not ja | HIGH | Interop |
-| JPN_025 | GTFS-JP: agency_timezone is not Asia/Tokyo | HIGH | Interop |
-| JPN_026 | GTFS-JP: fare currency is not JPY | HIGH | Interop |
-| JPN_027 | GTFS-JP V3: route_type is not 3 | HIGH | Interop |
-| JPN_028 | GTFS-JP v3: required kana translation missing | MEDIUM | Quality |
-| JPN_029 | GTFS-JP v4: recommended kana translation missing | LOW | Quality |
-| JPN_030 | GTFS-JP v3: required Japanese translation missing | MEDIUM | Quality |
-| JPN_031 | GTFS-JP: zone_id missing at a stop served by zone-based fares | HIGH | Interop |
-| JPN_032 | GTFS-JP V3: agency_id is not in Corporate Number format | MEDIUM | Interop |
-| JPN_033 | GTFS-JP: reserved jp namespace used by a custom file or field | MEDIUM | Interop |

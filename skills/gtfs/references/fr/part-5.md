@@ -1,3 +1,31 @@
+## OPR — Cohérence d’exploitation
+
+| Règle | Titre | Gravité | Classe |
+|---|---|---|---|
+| OPR_001 | Intervalle de passage trop long sur la ligne | MOYENNE | Analytics |
+| OPR_003 | Effet accordéon (intervalle minimal trop faible) | FAIBLE | Analytics |
+| OPR_004 | Aucun service le week-end | INFO | Analytics |
+| OPR_005 | Fréquence de service inhabituelle | INFO | Analytics |
+| OPR_006 | La course compte trop peu d’arrêts (non fonctionnelle) | ÉLEVÉE | Analytics |
+| OPR_007 | Séquence d’arrêts répétée au sein d’une course | INFO | Analytics |
+| OPR_008 | Vitesse excessive sur plusieurs segments | INFO | Analytics |
+| OPR_009 | Heure de départ de la course de nuit trop tardive | INFO | Analytics |
+| OPR_010 | Conflits de politique d’accessibilité ou de transport des vélos sur la ligne | MOYENNE | Analytics |
+| OPR_011 | Le service n’a aucun jour actif | ÉLEVÉE | Analytics |
+| OPR_012 | Interruption de service | MOYENNE | Analytics |
+| OPR_013 | La ligne n’est exploitée que dans un seul sens (pas de sens retour) | INFO | Analytics |
+| OPR_014 | Temps de correspondance moyen trop long | MOYENNE | Analytics |
+| OPR_015 | La ligne n’est exploitée qu’avec un seul tracé | INFO | Analytics |
+| OPR_016 | Aucun service actif sur l’ensemble du jeu de données | INFO | Analytics |
+| OPR_017 | Distance de course trop courte | MOYENNE | Analytics |
+| OPR_019 | Chevauchement de calendriers sur la ligne (plusieurs services le même jour) | INFO | Analytics |
+| OPR_020 | Chevauchement de jours d’exception sur la ligne | FAIBLE | Analytics |
+| OPR_021 | Conflit de remplacement de calendrier : le remplacement et le service de base sont actifs simultanément | ÉLEVÉE | Analytics |
+| OPR_022 | Remplacement de calendrier non appliqué : le service de base circule le jour du remplacement | ÉLEVÉE | Analytics |
+| OPR_023 | Vide de remplacement de calendrier : aucun service actif dans la fenêtre | MOYENNE | Analytics |
+| OPR_024 | La ligne a un nombre de courses extrême | INFO | Analytics |
+| OPR_025 | Durée moyenne des courses du jeu de données inférieure à 60 secondes | ÉLEVÉE | Analytics |
+
 ## GEO — Géographique / spatial
 
 | Règle | Titre | Gravité | Classe |

@@ -88,6 +88,7 @@
 | AGN_016 | agency_phone suspect/placeholder | INFO | Quality |
 | AGN_017 | Inconsistent agency_lang across agencies | LOW | Interop |
 | AGN_018 | agency_id empty in a single-agency feed | INFO | Quality |
+| AGN_019 | agency_timezone far from the stops' location | LOW | Quality |
 
 ## STP — Stops
 
@@ -135,39 +136,38 @@
 | STP_045 | platform_code without parent_station | INFO | Quality |
 | STP_046 | Stop without parent_station right next to a station | LOW | Quality |
 | STP_047 | Two station records for the same place | LOW | Quality |
+| STP_049 | Stop timezone ignored (inherits a different station timezone) | LOW | Quality |
+| STP_050 | Stop visit allows neither boarding nor alighting | INFO | Quality |
 | STP_041 | Child stop name does not include the parent station name | LOW | Quality |
 | STP_042 | stop_url is invalid | LOW | Spec |
 | STP_043 | stop_access used in a forbidden context | MEDIUM | Spec |
 
-## RTS — Routes
+## CAL — Calendar
 
 | Rule | Title | Severity | Class |
 |---|---|---|---|
-| RTS_001 | Duplicate route_id | CRITICAL | Spec |
-| RTS_002 | agency_id not found | CRITICAL | Spec |
-| RTS_003 | Both route_short_name and route_long_name missing | CRITICAL | Spec |
-| RTS_004 | route_type missing or invalid | CRITICAL | Spec |
-| RTS_005 | route_url invalid | MEDIUM | Spec |
-| RTS_006 | route_color invalid hex color | MEDIUM | Spec |
-| RTS_007 | route_text_color invalid hex color | MEDIUM | Spec |
-| RTS_008 | Route color and text color have low contrast | MEDIUM | Quality |
-| RTS_010 | route_short_name too long | LOW | Quality |
-| RTS_011 | route_long_name too long | INFO | Quality |
-| RTS_012 | Route with no trips | MEDIUM | Quality |
-| RTS_013 | continuous_pickup invalid | LOW | Spec |
-| RTS_016 | Route with no active service days | LOW | Quality |
-| RTS_017 | Route with no shape defined | INFO | Quality |
-| RTS_018 | continuous_drop_off invalid | LOW | Spec |
-| RTS_019 | Duplicate route name | MEDIUM | Quality |
-| RTS_020 | Route and agency share the same URL | INFO | Quality |
-| RTS_021 | route_short_name exceeds Google Transit limit (6 characters) | LOW | Quality |
-| RTS_022 | route_long_name contains route_short_name | LOW | Quality |
-| RTS_023 | route_desc repeats a route name | INFO | Quality |
-| RTS_024 | cemv_support invalid (route) | LOW | Spec |
-| RTS_025 | routes.txt agency_id empty (recommended) | INFO | Quality |
-| RTS_026 | Duplicate short route name | INFO | Quality |
-| RTS_027 | Duplicate long route name | INFO | Quality |
-| RTS_028 | continuous_pickup/drop_off forbidden on a Flex route | HIGH | Spec |
-| RTS_029 | route_sort_order is invalid | LOW | Spec |
-| RTS_030 | route_type uses an extended value outside the core enum | LOW | Interop |
-| RTS_031 | route_id missing | CRITICAL | Spec |
+| CAL_026 | Feed validity period extends beyond the service window | INFO | Quality |
+| CAL_001 | Duplicate service_id | CRITICAL | Spec |
+| CAL_002 | Calendar day field invalid value | CRITICAL | Spec |
+| CAL_003 | start_date invalid | CRITICAL | Spec |
+| CAL_004 | end_date invalid | CRITICAL | Spec |
+| CAL_005 | start_date is after end_date | CRITICAL | Interop |
+| CAL_006 | Weekly schedule has all days disabled | INFO | Quality |
+| CAL_007 | Gap in service period | INFO | Analytics |
+| CAL_008 | Service expires soon | INFO | Analytics |
+| CAL_009 | All feed services have expired | INFO | Analytics |
+| CAL_010 | Service has too few active days | MEDIUM | Analytics |
+| CAL_011 | Unused service | LOW | Quality |
+| CAL_012 | Service gap in the near future | INFO | Analytics |
+| CAL_013 | Expired service period | INFO | Analytics |
+| CAL_014 | Service dates outside feed_info validity range | INFO | Interop |
+| CAL_015 | All calendar dates in the future (no active trips today) | INFO | Analytics |
+| CAL_016 | Service extends to a very distant future date | INFO | Quality |
+| CAL_017 | Calendar has not yet started (all active dates in the future) | INFO | Analytics |
+| CAL_018 | Service has no active weekdays (all days 0, none overridden by calendar_dates) | INFO | Quality |
+| CAL_020 | Feed validity window exceeds 5 years | INFO | Quality |
+| CAL_021 | Active today but no service in the upcoming days | INFO | Analytics |
+| CAL_022 | service_id missing | CRITICAL | Spec |
+| CAL_023 | Calendar end_date far in the future (suspect) | MEDIUM | Quality |
+| CAL_024 | Calendar inactive in the next 7 days | INFO | Analytics |
+| CAL_025 | Calendar day field is empty | CRITICAL | Spec |

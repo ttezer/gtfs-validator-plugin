@@ -1,3 +1,32 @@
+## LOC — locations.geojson
+
+| Règle | Titre | Gravité | Classe |
+|---|---|---|---|
+| LOC_001 | Type de géométrie inconnu ou invalide dans locations.geojson | ÉLEVÉE | Spec |
+| LOC_012 | locations.geojson n’est pas une FeatureCollection GeoJSON valide | ÉLEVÉE | Spec |
+| LOC_002 | L’objet Feature a une géométrie nulle ou absente | CRITIQUE | Spec |
+| LOC_003 | L’objet Feature n’a pas la propriété obligatoire « id » | CRITIQUE | Spec |
+| LOC_004 | L’anneau du polygone n’est pas fermé | MOYENNE | Spec |
+| LOC_005 | La FeatureCollection ne contient aucun objet Feature | FAIBLE | Quality |
+| LOC_006 | La superficie du polygone dépasse 500 km² | INFO | Quality |
+| LOC_007 | Identifiant « id » d’objet Feature en double dans la FeatureCollection | MOYENNE | Spec |
+| LOC_008 | Membre « type » absent ou différent de « Feature » | MOYENNE | Spec |
+| LOC_009 | Objet « properties » manquant dans l’objet Feature | MOYENNE | Spec |
+| LOC_011 | Polygone invalide : un anneau s’auto-intersecte ou un trou se situe à l’extérieur | ÉLEVÉE | Spec |
+| LOC_010 | Le membre « coordinates » de la géométrie est absent ou n’est pas un tableau — la géométrie de la zone ne peut pas être résolue | CRITIQUE | Spec |
+
+## CLD — Dates de calendrier
+
+| Règle | Titre | Gravité | Classe |
+|---|---|---|---|
+| CLD_001 | service_id manquant | CRITIQUE | Spec |
+| CLD_002 | Format de date invalide | CRITIQUE | Spec |
+| CLD_003 | exception_type manquant ou invalide | CRITIQUE | Spec |
+| CLD_004 | Un service défini uniquement par calendar_dates n’a aucune date active | ÉLEVÉE | Quality |
+| CLD_005 | Date hors plage | INFO | Quality |
+| CLD_006 | Trop de jours d’exception | INFO | Analytics |
+| CLD_007 | Nombre excessif d’exceptions de calendrier | INFO | Analytics |
+
 ## SHP — Tracés
 
 | Règle | Titre | Gravité | Classe |
@@ -181,41 +210,3 @@
 | FTR_009 | transfer_count obligatoire lorsque les groupes de trajets sont identiques | MOYENNE | Spec |
 | FTR_010 | transfer_count interdit lorsque les groupes de trajets diffèrent | MOYENNE | Spec |
 | FTR_011 | duration_limit défini mais duration_limit_type manquant | MOYENNE | Spec |
-
-## ARS — Zones (Tarifs v2)
-
-| Règle | Titre | Gravité | Classe |
-|---|---|---|---|
-| ARS_001 | area_id en double | CRITIQUE | Spec |
-| ARS_002 | areas.txt contient un area_id vide | CRITIQUE | Spec |
-
-## SAR — Zones d’arrêt (Tarifs v2)
-
-| Règle | Titre | Gravité | Classe |
-|---|---|---|---|
-| SAR_001 | area_id introuvable | CRITIQUE | Spec |
-| SAR_002 | stop_id introuvable | CRITIQUE | Spec |
-| SAR_003 | stop_areas contient un area_id vide | CRITIQUE | Spec |
-| SAR_004 | stop_areas contient un stop_id vide | CRITIQUE | Spec |
-
-## NET — Réseaux (Tarifs v2)
-
-| Règle | Titre | Gravité | Classe |
-|---|---|---|---|
-| NET_001 | network_id en double | CRITIQUE | Spec |
-| NET_002 | route_networks.network_id manquant ou introuvable | CRITIQUE | Spec |
-| NET_003 | route_networks.route_id manquant ou introuvable | CRITIQUE | Spec |
-| NET_004 | networks.txt contient un network_id vide | CRITIQUE | Spec |
-
-## TFR — Plages horaires (Tarifs v2)
-
-| Règle | Titre | Gravité | Classe |
-|---|---|---|---|
-| TFR_001 | timeframe_group_id manquant | CRITIQUE | Spec |
-| TFR_002 | service_id introuvable | CRITIQUE | Spec |
-| TFR_003 | Erreur de format sur start_time ou end_time | ÉLEVÉE | Spec |
-| TFR_004 | end_time inférieure à start_time | MOYENNE | Quality |
-| TFR_005 | Plages horaires qui se chevauchent au sein d’un même groupe et service_id | MOYENNE | Spec |
-| TFR_006 | start_time ou end_time supérieure à 24:00:00 | CRITIQUE | Spec |
-| TFR_007 | Une seule des valeurs start_time et end_time est renseignée | CRITIQUE | Spec |
-| TFR_008 | timeframes contient un service_id vide | CRITIQUE | Spec |

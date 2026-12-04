@@ -1,3 +1,20 @@
+## FRQ — Frequencies
+
+| Rule | Title | Severity | Class |
+|---|---|---|---|
+| FRQ_001 | trip_id not found | CRITICAL | Spec |
+| FRQ_002 | start_time invalid | CRITICAL | Spec |
+| FRQ_003 | end_time invalid | CRITICAL | Spec |
+| FRQ_004 | headway_secs missing or invalid | CRITICAL | Spec |
+| FRQ_005 | end_time is before start_time | CRITICAL | Quality |
+| FRQ_006 | headway_secs too long | MEDIUM | Analytics |
+| FRQ_007 | exact_times invalid | MEDIUM | Spec |
+| FRQ_008 | headway_secs is zero (invalid frequency) | CRITICAL | Spec |
+| FRQ_009 | Frequency interval too short | MEDIUM | Quality |
+| FRQ_010 | Very high frequency (bunching risk) | INFO | Analytics |
+| FRQ_011 | Overlapping frequency periods | HIGH | Spec |
+| FRQ_012 | exact_times=1 with end_time on a headway boundary | LOW | Spec |
+
 ## TRF — Transfers
 
 | Rule | Title | Severity | Class |
@@ -220,27 +237,3 @@
 | LVL_006 | level_id missing on elevator-connected stop | MEDIUM | Quality |
 | LVL_007 | level_index missing | CRITICAL | Spec |
 | LVL_008 | level_id missing | CRITICAL | Spec |
-
-## FIN — Feed Info
-
-| Rule | Title | Severity | Class |
-|---|---|---|---|
-| FIN_001 | feed_publisher_name missing | CRITICAL | Spec |
-| FIN_002 | feed_publisher_url missing or invalid | CRITICAL | Spec |
-| FIN_003 | feed_lang missing | CRITICAL | Spec |
-| FIN_004 | default_lang invalid | MEDIUM | Spec |
-| FIN_005 | feed_start_date invalid | MEDIUM | Spec |
-| FIN_006 | feed_end_date invalid or past | HIGH | Spec |
-| FIN_007 | feed_version missing | LOW | Quality |
-| FIN_008 | feed_contact_email invalid | LOW | Spec |
-| FIN_009 | feed_contact_url invalid | LOW | Spec |
-| FIN_010 | Feed validity expired | HIGH | Analytics |
-| FIN_012 | feed_start_date is after feed_end_date | LOW | Spec |
-| FIN_013 | fare_attributes.agency_id recommended but missing | INFO | Quality |
-| FIN_014 | Feed validity dates (feed_start_date/feed_end_date) missing | LOW | Quality |
-| FIN_015 | Multiple feed_info records | MEDIUM | Quality |
-| FIN_016 | feed_start_date in the future (feed not yet active) | LOW | Quality |
-| FIN_017 | Feed expires in the very distant future | INFO | Quality |
-| FIN_018 | Both feed_contact_email and feed_contact_url missing | LOW | Quality |
-| FIN_019 | Feed validity expires within 7 days | LOW | Quality |
-| FIN_020 | Feed validity window shorter than 7 days | INFO | Quality |

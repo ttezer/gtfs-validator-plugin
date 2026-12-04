@@ -88,6 +88,7 @@
 | AGN_016 | agency_phone şüpheli/yer-tutucu numara | BİLGİ | Quality |
 | AGN_017 | Agency'ler arası agency_lang tutarsız | DÜŞÜK | Interop |
 | AGN_018 | Tek kuruluşta agency_id boş | BİLGİ | Quality |
+| AGN_019 | agency_timezone durakların konumundan uzak | DÜŞÜK | Quality |
 
 ## STP — Stops (Duraklar)
 
@@ -135,39 +136,38 @@
 | STP_045 | platform_code var ama parent_station boş | BİLGİ | Quality |
 | STP_046 | parent_station boş durak bir istasyonun hemen yanında | DÜŞÜK | Quality |
 | STP_047 | Aynı yer için iki istasyon kaydı | DÜŞÜK | Quality |
+| STP_049 | Durak saat dilimi yok sayılıyor (istasyondan farklı saat dilimi devralıyor) | DÜŞÜK | Quality |
+| STP_050 | Durakta ne binilebiliyor ne inilebiliyor | BİLGİ | Quality |
 | STP_041 | Alt durak adı üst istasyon adını içermiyor | DÜŞÜK | Quality |
 | STP_042 | stop_url geçersiz | DÜŞÜK | Spec |
 | STP_043 | stop_access yasak bağlamda kullanılmış | ORTA | Spec |
 
-## RTS — Routes (Hatlar)
+## CAL — Calendar (Takvim)
 
 | Kural | Başlık | Önem | Sınıf |
 |---|---|---|---|
-| RTS_001 | route_id yineleniyor | KRİTİK | Spec |
-| RTS_002 | agency_id bulunamadı | KRİTİK | Spec |
-| RTS_003 | route_short_name ve route_long_name ikisi de eksik | KRİTİK | Spec |
-| RTS_004 | route_type eksik veya geçersiz | KRİTİK | Spec |
-| RTS_005 | route_url geçersiz | ORTA | Spec |
-| RTS_006 | route_color geçersiz hex renk | ORTA | Spec |
-| RTS_007 | route_text_color geçersiz hex renk | ORTA | Spec |
-| RTS_008 | Hat rengi ve metin rengi kontrast düşük | ORTA | Quality |
-| RTS_010 | route_short_name çok uzun | DÜŞÜK | Quality |
-| RTS_011 | route_long_name çok uzun | BİLGİ | Quality |
-| RTS_012 | Seferi olmayan hat | ORTA | Quality |
-| RTS_013 | continuous_pickup geçersiz | DÜŞÜK | Spec |
-| RTS_016 | Hiçbir aktif servis günü olmayan hat | DÜŞÜK | Quality |
-| RTS_017 | Shape tanımlı olmayan hat | BİLGİ | Quality |
-| RTS_018 | continuous_drop_off geçersiz | DÜŞÜK | Spec |
-| RTS_019 | Yinelenen hat adı | ORTA | Quality |
-| RTS_020 | Hat ve acente aynı URL'yi paylaşıyor | BİLGİ | Quality |
-| RTS_021 | Kısa hat adı Google Transit eşiğini (6 karakter) aşıyor | DÜŞÜK | Quality |
-| RTS_022 | Uzun hat adı kısa adı içeriyor | DÜŞÜK | Quality |
-| RTS_023 | Hat açıklaması hat adının kopyası | BİLGİ | Quality |
-| RTS_024 | cemv_support geçersiz (route) | DÜŞÜK | Spec |
-| RTS_025 | routes.txt agency_id boş (önerilen) | BİLGİ | Quality |
-| RTS_026 | Yinelenen kısa hat adı | BİLGİ | Quality |
-| RTS_027 | Yinelenen uzun hat adı | BİLGİ | Quality |
-| RTS_028 | Flex pencereli rotada continuous_pickup/drop_off yasak | YÜKSEK | Spec |
-| RTS_029 | route_sort_order geçersiz | DÜŞÜK | Spec |
-| RTS_030 | route_type çekirdek enum dışında genişletilmiş değer | DÜŞÜK | Interop |
-| RTS_031 | route_id eksik | KRİTİK | Spec |
+| CAL_026 | Feed geçerlilik dönemi servis penceresini aşıyor | BİLGİ | Quality |
+| CAL_001 | service_id yineleniyor | KRİTİK | Spec |
+| CAL_002 | Takvim gün alanı geçersiz değer | KRİTİK | Spec |
+| CAL_003 | start_date eksik veya geçersiz format | KRİTİK | Spec |
+| CAL_004 | end_date eksik veya geçersiz format | KRİTİK | Spec |
+| CAL_005 | start_date end_date'den sonra | KRİTİK | Interop |
+| CAL_006 | Haftalık bazda tüm günler pasif (calendar_dates ile override mümkün) | BİLGİ | Quality |
+| CAL_007 | Servis döneminde boşluk | BİLGİ | Analytics |
+| CAL_008 | Servis tarihi yakında sona eriyor | BİLGİ | Analytics |
+| CAL_009 | Feed'deki tüm takvim dönemleri sona ermiş | BİLGİ | Analytics |
+| CAL_010 | Serviste aktif gün sayısı çok az | ORTA | Analytics |
+| CAL_011 | Kullanılmayan servis | DÜŞÜK | Quality |
+| CAL_012 | Yakın gelecekte servis boşluğu var | BİLGİ | Analytics |
+| CAL_013 | Geçmiş tarihli servis dönemi | BİLGİ | Analytics |
+| CAL_014 | Servis tarihleri feed_info geçerlilik aralığı dışında | BİLGİ | Interop |
+| CAL_015 | Tüm takvim tarihleri gelecekte (bugün aktif sefer yok) | BİLGİ | Analytics |
+| CAL_016 | Servis çok uzak bir gelecek tarihine kadar uzanıyor | BİLGİ | Quality |
+| CAL_017 | Takvim henüz başlamamış (tüm aktif tarihler gelecekte) | BİLGİ | Analytics |
+| CAL_018 | Servisin aktif haftanın günü yok (tüm günler 0, calendar_dates ile geçersiz kılınan yok) | BİLGİ | Quality |
+| CAL_020 | Feed geçerlilik penceresi 5 yılı aşıyor | BİLGİ | Quality |
+| CAL_021 | Servis bugünü kapsıyor ama yakın günlerde aktif sefer yok | BİLGİ | Analytics |
+| CAL_022 | service_id eksik | KRİTİK | Spec |
+| CAL_023 | Takvim end_date çok ileri (şüpheli) | ORTA | Quality |
+| CAL_024 | Takvim önümüzdeki 7 günde aktif değil | BİLGİ | Analytics |
+| CAL_025 | Takvim gün alanı boş (değer verilmemiş) | KRİTİK | Spec |

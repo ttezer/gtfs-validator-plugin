@@ -1,3 +1,41 @@
+## ARS — Zones (Tarifs v2)
+
+| Règle | Titre | Gravité | Classe |
+|---|---|---|---|
+| ARS_001 | area_id en double | CRITIQUE | Spec |
+| ARS_002 | areas.txt contient un area_id vide | CRITIQUE | Spec |
+
+## SAR — Zones d’arrêt (Tarifs v2)
+
+| Règle | Titre | Gravité | Classe |
+|---|---|---|---|
+| SAR_001 | area_id introuvable | CRITIQUE | Spec |
+| SAR_002 | stop_id introuvable | CRITIQUE | Spec |
+| SAR_003 | stop_areas contient un area_id vide | CRITIQUE | Spec |
+| SAR_004 | stop_areas contient un stop_id vide | CRITIQUE | Spec |
+
+## NET — Réseaux (Tarifs v2)
+
+| Règle | Titre | Gravité | Classe |
+|---|---|---|---|
+| NET_001 | network_id en double | CRITIQUE | Spec |
+| NET_002 | route_networks.network_id manquant ou introuvable | CRITIQUE | Spec |
+| NET_003 | route_networks.route_id manquant ou introuvable | CRITIQUE | Spec |
+| NET_004 | networks.txt contient un network_id vide | CRITIQUE | Spec |
+
+## TFR — Plages horaires (Tarifs v2)
+
+| Règle | Titre | Gravité | Classe |
+|---|---|---|---|
+| TFR_001 | timeframe_group_id manquant | CRITIQUE | Spec |
+| TFR_002 | service_id introuvable | CRITIQUE | Spec |
+| TFR_003 | Erreur de format sur start_time ou end_time | ÉLEVÉE | Spec |
+| TFR_004 | end_time inférieure à start_time | MOYENNE | Quality |
+| TFR_005 | Plages horaires qui se chevauchent au sein d’un même groupe et service_id | MOYENNE | Spec |
+| TFR_006 | start_time ou end_time supérieure à 24:00:00 | CRITIQUE | Spec |
+| TFR_007 | Une seule des valeurs start_time et end_time est renseignée | CRITIQUE | Spec |
+| TFR_008 | timeframes contient un service_id vide | CRITIQUE | Spec |
+
 ## PTH — Cheminements
 
 | Règle | Titre | Gravité | Classe |
@@ -149,31 +187,3 @@
 | XFL_028 | Agence avec cemv=1 mais aucun support sans contact | INFO | Quality |
 | XFL_029 | Ligne avec cemv=1 mais aucun support sans contact | INFO | Quality |
 | XFL_030 | Support sans contact présent mais aucun cemv=1 | INFO | Quality |
-
-## OPR — Cohérence d’exploitation
-
-| Règle | Titre | Gravité | Classe |
-|---|---|---|---|
-| OPR_001 | Intervalle de passage trop long sur la ligne | MOYENNE | Analytics |
-| OPR_003 | Effet accordéon (intervalle minimal trop faible) | FAIBLE | Analytics |
-| OPR_004 | Aucun service le week-end | INFO | Analytics |
-| OPR_005 | Fréquence de service inhabituelle | INFO | Analytics |
-| OPR_006 | La course compte trop peu d’arrêts (non fonctionnelle) | ÉLEVÉE | Analytics |
-| OPR_007 | Séquence d’arrêts répétée au sein d’une course | INFO | Analytics |
-| OPR_008 | Vitesse excessive sur plusieurs segments | INFO | Analytics |
-| OPR_009 | Heure de départ de la course de nuit trop tardive | INFO | Analytics |
-| OPR_010 | Conflits de politique d’accessibilité ou de transport des vélos sur la ligne | MOYENNE | Analytics |
-| OPR_011 | Le service n’a aucun jour actif | ÉLEVÉE | Analytics |
-| OPR_012 | Interruption de service | MOYENNE | Analytics |
-| OPR_013 | La ligne n’est exploitée que dans un seul sens (pas de sens retour) | INFO | Analytics |
-| OPR_014 | Temps de correspondance moyen trop long | MOYENNE | Analytics |
-| OPR_015 | La ligne n’est exploitée qu’avec un seul tracé | INFO | Analytics |
-| OPR_016 | Aucun service actif sur l’ensemble du jeu de données | INFO | Analytics |
-| OPR_017 | Distance de course trop courte | MOYENNE | Analytics |
-| OPR_019 | Chevauchement de calendriers sur la ligne (plusieurs services le même jour) | INFO | Analytics |
-| OPR_020 | Chevauchement de jours d’exception sur la ligne | FAIBLE | Analytics |
-| OPR_021 | Conflit de remplacement de calendrier : le remplacement et le service de base sont actifs simultanément | ÉLEVÉE | Analytics |
-| OPR_022 | Remplacement de calendrier non appliqué : le service de base circule le jour du remplacement | ÉLEVÉE | Analytics |
-| OPR_023 | Vide de remplacement de calendrier : aucun service actif dans la fenêtre | MOYENNE | Analytics |
-| OPR_024 | La ligne a un nombre de courses extrême | INFO | Analytics |
-| OPR_025 | Durée moyenne des courses du jeu de données inférieure à 60 secondes | ÉLEVÉE | Analytics |
