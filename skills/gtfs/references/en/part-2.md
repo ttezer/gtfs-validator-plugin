@@ -88,7 +88,7 @@
 | STM_020 | Zero travel time (distance > 200m) | HIGH | Quality |
 | STM_021 | Distance between stops is zero or negative | INFO | Analytics |
 | STM_022 | timepoint invalid | MEDIUM | Spec |
-| STM_024 | shape_dist_traveled unit inconsistency | INFO | Quality |
+| STM_024 | shape_dist_traveled unit inconsistency | MEDIUM | Spec |
 | STM_025 | Short segment timing | INFO | Analytics |
 | STM_026 | Excessive distance between stops | INFO | Analytics |
 | STM_028 | Trip duration too long | HIGH | Analytics |
@@ -106,7 +106,7 @@
 | STM_060 | Zone, window and pickup/drop-off overlap at once within a trip | HIGH | Spec |
 | STM_061 | Impossible speed between distant non-consecutive stops | HIGH | Interop |
 | STM_059 | booking_rule_id recommended when pickup_type/drop_off_type=2 | LOW | Quality |
-| STM_041 | stop_id and location_id/group_id cannot be used together | HIGH | Spec |
+| STM_041 | More than one of stop_id, location_id and location_group_id | HIGH | Spec |
 | STM_042 | stop_headsign contains characters unsupported by Google Transit | LOW | Interop |
 | STM_043 | Trip has extreme stop count (>200) | INFO | Analytics |
 | STM_044 | Feed stop_times exceeds 2,000,000 rows (WASM performance warning) | INFO | Analytics |

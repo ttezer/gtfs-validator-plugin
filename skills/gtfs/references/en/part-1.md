@@ -36,6 +36,8 @@
 | ARC_034 | Header row repeated as a data row | HIGH | Spec |
 | ARC_035 | Required file is empty | CRITICAL | Spec |
 | ARC_036 | ZIP stream header contradicts the central directory | LOW | Quality |
+| ARC_038 | Same ZIP file name contains different data | MEDIUM | Quality |
+| ARC_039 | Same ZIP file name contains identical data | LOW | Quality |
 | ARC_037 | Non-ASCII character in an ID field | LOW | Quality |
 
 ## BKR — Booking Rules
@@ -89,6 +91,7 @@
 | AGN_017 | Inconsistent agency_lang across agencies | LOW | Interop |
 | AGN_018 | agency_id empty in a single-agency feed | INFO | Quality |
 | AGN_019 | agency_timezone far from the stops' location | LOW | Quality |
+| AGN_020 | agency_phone contains text besides the number | LOW | Spec |
 
 ## STP — Stops
 

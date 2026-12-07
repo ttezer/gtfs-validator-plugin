@@ -90,3 +90,23 @@
 | JPN_031 | GTFS-JP：ゾーン運賃の対象停留所に zone_id がない | 高 | 相互運用 |
 | JPN_032 | GTFS-JP V3：agency_idが法人番号形式ではない | 中 | 相互運用 |
 | JPN_033 | GTFS-JP：カスタムファイルまたはフィールドで予約済みjp名前空間を使用 | 中 | 相互運用 |
+| JPN_034 | GTFS-JP：平日ダイヤが祝日に運行 | 低 | 品質 |
+| JPN_035 | GTFS-JP：jp_trip_descのないjp_trip_desc_symbol | 低 | 品質 |
+| JPN_036 | GTFS-JP：同じ停留所名に異なる読み仮名 | 低 | 品質 |
+| JPN_037 | GTFS-JP：英語の停留所名がローマ字でなく翻訳 | 低 | 品質 |
+| JPN_038 | GTFS-JP：法人番号の検査用数字が誤り | 低 | 品質 |
+| JPN_039 | GTFS-JP：停留所の座標が日本国外 | 低 | 品質 |
+| JPN_040 | GTFS-JP v4：推奨項目が未設定 | 情報 | 品質 |
+| JPN_041 | GTFS-JP：読み仮名に半角カタカナ | 情報 | 品質 |
+| JPN_042 | GTFS-JP v4：国内では不要な項目が設定されている | 情報 | 品質 |
+| JPN_043 | GTFS-JP：GTFS-Flexのファイルを含む | 情報 | 品質 |
+| JPN_044 | GTFS-JP v4：feed_versionに日付がない | 情報 | 品質 |
+| JPN_045 | GTFS-JP：電話番号にハイフンがない | 情報 | 品質 |
+| JPN_046 | GTFS-JP：platform_codeに全角文字 | 情報 | 品質 |
+| JPN_047 | GTFS-JP：停留所名にのりば番号 | 低 | 品質 |
+| JPN_048 | GTFS-JP v4：英語の翻訳がない | 情報 | 品質 |
+| JPN_049 | GTFS-JP：読み仮名に漢字・数字・英字 | 低 | 品質 |
+| JPN_050 | GTFS-JP：電話番号に文字や全角文字 | 低 | 品質 |
+| JPN_051 | GTFS-JP：URLにエンコードされていない文字 | 低 | 品質 |
+| JPN_052 | GTFS-JP：route_colorとroute_text_colorの片方のみ設定 | 低 | 品質 |
+| JPN_053 | GTFS-JP：読み仮名で長音符の代わりにハイフン | 情報 | 品質 |

@@ -70,3 +70,23 @@
 | JPN_031 | GTFS-JP: bölgeye bağlı ücret kullanılan durakta zone_id eksik | YÜKSEK | Interop |
 | JPN_032 | GTFS-JP V3: agency_id Corporate Number biçiminde değil | ORTA | Interop |
 | JPN_033 | GTFS-JP: özel dosya veya alan adında ayrılmış jp ad alanı kullanılmış | ORTA | Interop |
+| JPN_034 | GTFS-JP: hafta içi servisi resmî tatillerde çalışıyor | DÜŞÜK | Quality |
+| JPN_035 | GTFS-JP: jp_trip_desc olmadan jp_trip_desc_symbol | DÜŞÜK | Quality |
+| JPN_036 | GTFS-JP: aynı durak adına farklı kana okunuşları | DÜŞÜK | Quality |
+| JPN_037 | GTFS-JP: İngilizce durak adı romaji yerine çevrilmiş | DÜŞÜK | Quality |
+| JPN_038 | GTFS-JP: 法人番号 kontrol hanesi yanlış | DÜŞÜK | Quality |
+| JPN_039 | GTFS-JP: durak koordinatı Japonya dışında | DÜŞÜK | Quality |
+| JPN_040 | GTFS-JP v4: önerilen alan eksik | BİLGİ | Quality |
+| JPN_041 | GTFS-JP: kana okunuşunda yarım genişlik katakana | BİLGİ | Quality |
+| JPN_042 | GTFS-JP v4: Japonya'da gerekmeyen alan dolu | BİLGİ | Quality |
+| JPN_043 | GTFS-JP: feed GTFS-Flex dosyaları içeriyor | BİLGİ | Quality |
+| JPN_044 | GTFS-JP v4: feed_version'da tarih yok | BİLGİ | Quality |
+| JPN_045 | GTFS-JP: telefon numarası tiresiz | BİLGİ | Quality |
+| JPN_046 | GTFS-JP: platform_code'da tam genişlik karakter | BİLGİ | Quality |
+| JPN_047 | GTFS-JP: durak adında peron numarası | DÜŞÜK | Quality |
+| JPN_048 | GTFS-JP v4: İngilizce çeviri eksik | BİLGİ | Quality |
+| JPN_049 | GTFS-JP: kana okunuşunda kanji, rakam veya Latin harf | DÜŞÜK | Quality |
+| JPN_050 | GTFS-JP: telefon numarasında metin veya tam genişlik karakter | DÜŞÜK | Quality |
+| JPN_051 | GTFS-JP: URL'de kodlanmamış ASCII dışı karakter | DÜŞÜK | Quality |
+| JPN_052 | GTFS-JP: route_color ve route_text_color birlikte verilmemiş | DÜŞÜK | Quality |
+| JPN_053 | GTFS-JP: kana okunuşunda uzatma işareti yerine tire | BİLGİ | Quality |

@@ -62,9 +62,9 @@
 | TRF_010 | Aktarma süresi çok uzun | ORTA | Analytics |
 | TRF_011 | Aktarma tanımlandı ama mesafe uzak | BİLGİ | Quality |
 | TRF_012 | Yinelenen aktarma kaydı | KRİTİK | Spec |
-| TRF_013 | Aktarma türü bağlamla uyumsuz | KRİTİK | Quality |
+| TRF_013 | Aktarma türü bağlamla uyumsuz | KRİTİK | Spec |
 | TRF_014 | in-seat aktarma için sefer yok | YÜKSEK | Spec |
-| TRF_015 | in-seat aktarma geçersiz | YÜKSEK | Quality |
+| TRF_015 | in-seat aktarma geçersiz | YÜKSEK | Spec |
 | TRF_016 | Aktarma koşulu çelişkili | KRİTİK | Spec |
 | TRF_017 | Sefer aktarması yanlış hat | YÜKSEK | Spec |
 | TRF_018 | Sefer aktarması aynı seferi gösteriyor | ORTA | Quality |

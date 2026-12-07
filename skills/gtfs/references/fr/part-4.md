@@ -53,7 +53,7 @@
 | PTH_011 | Le cheminement forme une boucle | ÉLEVÉE | Quality |
 | PTH_012 | Aucun cheminement accessible vers la station | ÉLEVÉE | Spec |
 | PTH_013 | Analyse des cheminements accessibles | INFO | Analytics |
-| PTH_014 | Le cheminement franchit la limite de la station | CRITIQUE | Quality |
+| PTH_014 | Le cheminement franchit la limite de la station | MOYENNE | Quality |
 | PTH_015 | Le cheminement mène à un arrêt inatteignable | MOYENNE | Analytics |
 | PTH_016 | Sortie définie comme bidirectionnelle | ÉLEVÉE | Spec |
 | PTH_017 | max_slope n’est pas un nombre | MOYENNE | Spec |

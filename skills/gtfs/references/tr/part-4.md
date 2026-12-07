@@ -15,7 +15,7 @@
 | PTH_011 | Geçit döngü oluşturuyor | YÜKSEK | Quality |
 | PTH_012 | İstasyona erişilebilir yol yok | YÜKSEK | Spec |
 | PTH_013 | Erişilebilir yol analizi | BİLGİ | Analytics |
-| PTH_014 | Geçit istasyon sınırını aşıyor | KRİTİK | Quality |
+| PTH_014 | Geçit istasyon sınırını aşıyor | ORTA | Quality |
 | PTH_015 | Geçit hedefi erişilemeyen durakta | ORTA | Analytics |
 | PTH_016 | Çıkış kapısı çift yönlü tanımlanmış | YÜKSEK | Spec |
 | PTH_017 | max_slope sayı değil | ORTA | Spec |

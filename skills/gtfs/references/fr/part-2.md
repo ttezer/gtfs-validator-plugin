@@ -118,7 +118,7 @@
 | STM_020 | Temps de parcours nul (distance > 200 m) | ÉLEVÉE | Quality |
 | STM_021 | Distance entre arrêts nulle ou négative | INFO | Analytics |
 | STM_022 | timepoint invalide | MOYENNE | Spec |
-| STM_024 | Incohérence d’unité pour shape_dist_traveled | INFO | Quality |
+| STM_024 | Incohérence d’unité pour shape_dist_traveled | MOYENNE | Spec |
 | STM_025 | Durée de segment très courte | INFO | Analytics |
 | STM_026 | Distance excessive entre deux arrêts | INFO | Analytics |
 | STM_028 | Durée de course trop longue | ÉLEVÉE | Analytics |
@@ -136,7 +136,7 @@
 | STM_060 | Zone, fenêtre et prise en charge/dépose se chevauchent simultanément au sein d’une course | ÉLEVÉE | Spec |
 | STM_061 | Vitesse impossible entre des arrêts éloignés non consécutifs | ÉLEVÉE | Interop |
 | STM_059 | booking_rule_id recommandé lorsque pickup_type/drop_off_type=2 | FAIBLE | Quality |
-| STM_041 | stop_id et location_id/group_id ne peuvent pas être utilisés ensemble | ÉLEVÉE | Spec |
+| STM_041 | Plusieurs champs parmi stop_id, location_id et location_group_id | ÉLEVÉE | Spec |
 | STM_042 | stop_headsign contient des caractères non pris en charge par Google Transit | FAIBLE | Interop |
 | STM_043 | Course au nombre d’arrêts extrême (>200) | INFO | Analytics |
 | STM_044 | Le fichier stop_times dépasse 2 000 000 d’enregistrements (avertissement de performance WASM) | INFO | Analytics |

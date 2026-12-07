@@ -118,3 +118,23 @@
 | JPN_031 | GTFS-JP : zone_id absent à un arrêt desservi par une tarification zonale | ÉLEVÉE | Interop |
 | JPN_032 | GTFS-JP V3 : agency_id n’a pas le format du numéro d’entreprise | MOYENNE | Interop |
 | JPN_033 | GTFS-JP : espace de noms jp réservé utilisé par un fichier ou champ personnalisé | MOYENNE | Interop |
+| JPN_034 | GTFS-JP : service de semaine les jours fériés | FAIBLE | Quality |
+| JPN_035 | GTFS-JP : jp_trip_desc_symbol sans jp_trip_desc | FAIBLE | Quality |
+| JPN_036 | GTFS-JP : un nom d’arrêt avec plusieurs lectures kana | FAIBLE | Quality |
+| JPN_037 | GTFS-JP : nom d’arrêt anglais traduit au lieu d’être romanisé | FAIBLE | Quality |
+| JPN_038 | GTFS-JP : chiffre de contrôle du 法人番号 erroné | FAIBLE | Quality |
+| JPN_039 | GTFS-JP : coordonnées d’arrêt hors du Japon | FAIBLE | Quality |
+| JPN_040 | GTFS-JP v4 : champ recommandé manquant | INFO | Quality |
+| JPN_041 | GTFS-JP : katakana demi-chasse dans une lecture kana | INFO | Quality |
+| JPN_042 | GTFS-JP v4 : champ inutile au Japon renseigné | INFO | Quality |
+| JPN_043 | GTFS-JP : le flux contient des fichiers GTFS-Flex | INFO | Quality |
+| JPN_044 | GTFS-JP v4 : feed_version sans date | INFO | Quality |
+| JPN_045 | GTFS-JP : numéro de téléphone sans tirets | INFO | Quality |
+| JPN_046 | GTFS-JP : caractères pleine chasse dans platform_code | INFO | Quality |
+| JPN_047 | GTFS-JP : numéro de quai dans le nom d’arrêt | FAIBLE | Quality |
+| JPN_048 | GTFS-JP v4 : traduction anglaise manquante | INFO | Quality |
+| JPN_049 | GTFS-JP : kanji, chiffres ou lettres latines dans une lecture kana | FAIBLE | Quality |
+| JPN_050 | GTFS-JP : numéro de téléphone avec texte ou caractères pleine chasse | FAIBLE | Quality |
+| JPN_051 | GTFS-JP : URL avec caractères non ASCII non encodés | FAIBLE | Quality |
+| JPN_052 | GTFS-JP : route_color et route_text_color non renseignés ensemble | FAIBLE | Quality |
+| JPN_053 | GTFS-JP : tiret au lieu du signe de voyelle longue dans une lecture kana | INFO | Quality |

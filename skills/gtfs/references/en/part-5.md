@@ -35,3 +35,23 @@
 | JPN_031 | GTFS-JP: zone_id missing at a stop served by zone-based fares | HIGH | Interop |
 | JPN_032 | GTFS-JP V3: agency_id is not in Corporate Number format | MEDIUM | Interop |
 | JPN_033 | GTFS-JP: reserved jp namespace used by a custom file or field | MEDIUM | Interop |
+| JPN_034 | GTFS-JP: weekday service runs on national holidays | LOW | Quality |
+| JPN_035 | GTFS-JP: jp_trip_desc_symbol without jp_trip_desc | LOW | Quality |
+| JPN_036 | GTFS-JP: one stop name with different kana readings | LOW | Quality |
+| JPN_037 | GTFS-JP: English stop name translated instead of romanized | LOW | Quality |
+| JPN_038 | GTFS-JP: 法人番号 check digit is wrong | LOW | Quality |
+| JPN_039 | GTFS-JP: stop coordinates outside Japan | LOW | Quality |
+| JPN_040 | GTFS-JP v4: recommended field missing | INFO | Quality |
+| JPN_041 | GTFS-JP: half-width katakana in kana reading | INFO | Quality |
+| JPN_042 | GTFS-JP v4: field not needed in Japan is filled | INFO | Quality |
+| JPN_043 | GTFS-JP: feed contains GTFS-Flex files | INFO | Quality |
+| JPN_044 | GTFS-JP v4: feed_version has no date | INFO | Quality |
+| JPN_045 | GTFS-JP: phone number without hyphens | INFO | Quality |
+| JPN_046 | GTFS-JP: full-width characters in platform_code | INFO | Quality |
+| JPN_047 | GTFS-JP: platform number in stop name | LOW | Quality |
+| JPN_048 | GTFS-JP v4: English translation missing | INFO | Quality |
+| JPN_049 | GTFS-JP: kanji, digits or Latin letters in kana reading | LOW | Quality |
+| JPN_050 | GTFS-JP: phone number with text or full-width characters | LOW | Quality |
+| JPN_051 | GTFS-JP: URL with unencoded non-ASCII characters | LOW | Quality |
+| JPN_052 | GTFS-JP: route_color and route_text_color not set together | LOW | Quality |
+| JPN_053 | GTFS-JP: dash instead of long vowel mark in kana reading | INFO | Quality |

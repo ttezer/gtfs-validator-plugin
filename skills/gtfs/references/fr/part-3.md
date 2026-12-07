@@ -91,9 +91,9 @@
 | TRF_010 | Temps de correspondance trop long | MOYENNE | Analytics |
 | TRF_011 | Correspondance définie mais distance importante | INFO | Quality |
 | TRF_012 | Enregistrement de correspondance en double | CRITIQUE | Spec |
-| TRF_013 | Type de correspondance incohérent avec le contexte | CRITIQUE | Quality |
+| TRF_013 | Type de correspondance incohérent avec le contexte | CRITIQUE | Spec |
 | TRF_014 | Aucune course pour une correspondance sans changement de véhicule | ÉLEVÉE | Spec |
-| TRF_015 | Correspondance sans changement de véhicule invalide | ÉLEVÉE | Quality |
+| TRF_015 | Correspondance sans changement de véhicule invalide | ÉLEVÉE | Spec |
 | TRF_016 | Conditions de correspondance contradictoires | CRITIQUE | Spec |
 | TRF_017 | Correspondance de course sur la mauvaise ligne | ÉLEVÉE | Spec |
 | TRF_018 | La correspondance de course référence la même course | MOYENNE | Quality |

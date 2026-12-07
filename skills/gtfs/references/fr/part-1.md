@@ -36,6 +36,8 @@
 | ARC_034 | Ligne d’en-tête répétée comme enregistrement de données | ÉLEVÉE | Spec |
 | ARC_035 | Fichier obligatoire vide | CRITIQUE | Spec |
 | ARC_036 | En-tête de flux ZIP en contradiction avec le répertoire central | FAIBLE | Quality |
+| ARC_038 | Même nom dans le ZIP avec un contenu différent | MOYENNE | Quality |
+| ARC_039 | Même nom dans le ZIP avec un contenu identique | FAIBLE | Quality |
 | ARC_037 | Caractère non ASCII dans un champ d’identifiant | FAIBLE | Quality |
 
 ## BKR — Règles de réservation
@@ -89,6 +91,7 @@
 | AGN_017 | agency_lang incohérent entre agences | FAIBLE | Interop |
 | AGN_018 | agency_id vide dans un flux à agence unique | INFO | Quality |
 | AGN_019 | agency_timezone éloigné de l’emplacement des arrêts | FAIBLE | Quality |
+| AGN_020 | agency_phone contient du texte en plus du numéro | FAIBLE | Spec |
 
 ## STP — Arrêts
 

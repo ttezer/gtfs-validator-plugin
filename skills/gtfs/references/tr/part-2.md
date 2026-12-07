@@ -88,7 +88,7 @@
 | STM_020 | Sıfır geçiş süresi (mesafe > 200m) | YÜKSEK | Quality |
 | STM_021 | Duraklar arası mesafe sıfır veya negatif | BİLGİ | Analytics |
 | STM_022 | timepoint geçersiz | ORTA | Spec |
-| STM_024 | shape_dist_traveled birim tutarsızlığı | BİLGİ | Quality |
+| STM_024 | shape_dist_traveled birim tutarsızlığı | ORTA | Spec |
 | STM_025 | Kısa segment zamanlaması | BİLGİ | Analytics |
 | STM_026 | Durak arası mesafe aşırı uzun | BİLGİ | Analytics |
 | STM_028 | Sefer süresi çok uzun | YÜKSEK | Analytics |
@@ -106,7 +106,7 @@
 | STM_060 | Aynı seferde bölge, pencere ve pickup/drop_off eşzamanlı örtüşüyor | YÜKSEK | Spec |
 | STM_061 | Ardışık olmayan uzak duraklar arası imkânsız hız | YÜKSEK | Interop |
 | STM_059 | pickup_type/drop_off_type=2 iken booking_rule_id önerilir | DÜŞÜK | Quality |
-| STM_041 | stop_id ile location_id/group_id aynı anda kullanılamaz | YÜKSEK | Spec |
+| STM_041 | stop_id, location_id ve location_group_id alanlarından birden fazlası dolu | YÜKSEK | Spec |
 | STM_042 | stop_headsign Google Transit tarafından desteklenmeyen karakter içeriyor | DÜŞÜK | Interop |
 | STM_043 | Sefer aşırı fazla durağa sahip (>200) | BİLGİ | Analytics |
 | STM_044 | Feed stop_times satır sayısı 2 milyonu aşıyor | BİLGİ | Analytics |

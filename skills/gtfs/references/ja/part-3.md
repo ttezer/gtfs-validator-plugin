@@ -1,3 +1,15 @@
+## CLD — カレンダー例外（Calendar Dates）
+
+| ルール | タイトル | 重要度 | クラス |
+|---|---|---|---|
+| CLD_001 | service_idが不足 | 致命的 | 仕様 |
+| CLD_002 | 日付が欠落または形式が無効 | 致命的 | 仕様 |
+| CLD_003 | exception_typeが不足または無効 | 致命的 | 仕様 |
+| CLD_004 | calendar_datesのみのサービスにアクティブな日付なし | 高 | 品質 |
+| CLD_005 | 日付が合理的な年の範囲外 | 情報 | 品質 |
+| CLD_006 | 例外日が多すぎる | 情報 | 分析 |
+| CLD_007 | カレンダー例外が多すぎる | 情報 | 分析 |
+
 ## SHP — 形状（Shapes）
 
 | ルール | タイトル | 重要度 | クラス |
@@ -62,9 +74,9 @@
 | TRF_010 | min_transfer_timeが長すぎる | 中 | 分析 |
 | TRF_011 | 停留所は定義されているが歩行距離が非常に長い | 情報 | 品質 |
 | TRF_012 | 乗換レコードが重複 | 致命的 | 仕様 |
-| TRF_013 | 乗換タイプがコンテキストと不一致 | 致命的 | 品質 |
+| TRF_013 | 乗換タイプがコンテキストと不一致 | 致命的 | 仕様 |
 | TRF_014 | 席内乗換に対応する便なし | 高 | 仕様 |
-| TRF_015 | 席内乗換が無効 | 高 | 品質 |
+| TRF_015 | 席内乗換が無効 | 高 | 仕様 |
 | TRF_016 | 乗換条件が競合 | 致命的 | 仕様 |
 | TRF_017 | 乗換が誤った路線を参照 | 高 | 仕様 |
 | TRF_018 | from_trip_idとto_trip_idが同一の便 | 中 | 品質 |
@@ -206,16 +218,3 @@
 | NET_002 | route_networks.network_idが未入力または不明 | 致命的 | 仕様 |
 | NET_003 | route_networks.route_idが未入力または不明 | 致命的 | 仕様 |
 | NET_004 | networks.txtのnetwork_idが空 | 致命的 | 仕様 |
-
-## TFR — 時間帯（Timeframes, Fares v2）
-
-| ルール | タイトル | 重要度 | クラス |
-|---|---|---|---|
-| TFR_001 | timeframe_group_idが不足 | 致命的 | 仕様 |
-| TFR_002 | service_idが存在しない | 致命的 | 仕様 |
-| TFR_003 | start_timeまたはend_timeの形式が無効 | 高 | 仕様 |
-| TFR_004 | end_timeがstart_timeより前 | 中 | 品質 |
-| TFR_005 | 同一グループ・service_id内で時間範囲が重複 | 中 | 仕様 |
-| TFR_006 | start_timeまたはend_timeが24:00:00超 | 致命的 | 仕様 |
-| TFR_007 | start_timeとend_timeの一方のみ指定 | 致命的 | 仕様 |
-| TFR_008 | timeframesのservice_idが空 | 致命的 | 仕様 |

@@ -36,6 +36,8 @@
 | ARC_034 | Başlık satırı veri satırı olarak tekrarlanmış | YÜKSEK | Spec |
 | ARC_035 | Zorunlu dosya boş | KRİTİK | Spec |
 | ARC_036 | ZIP akış başlığı merkez diziniyle çelişiyor | DÜŞÜK | Quality |
+| ARC_038 | ZIP'te aynı adlı dosyanın içeriği farklı | ORTA | Quality |
+| ARC_039 | ZIP'te aynı adlı dosyanın içeriği aynı | DÜŞÜK | Quality |
 | ARC_037 | ID alanında ASCII dışı karakter | DÜŞÜK | Quality |
 
 ## BKR — Booking Rules (Rezervasyon Kuralları)
@@ -89,6 +91,7 @@
 | AGN_017 | Agency'ler arası agency_lang tutarsız | DÜŞÜK | Interop |
 | AGN_018 | Tek kuruluşta agency_id boş | BİLGİ | Quality |
 | AGN_019 | agency_timezone durakların konumundan uzak | DÜŞÜK | Quality |
+| AGN_020 | agency_phone numaranın yanında açıklama içeriyor | DÜŞÜK | Spec |
 
 ## STP — Stops (Duraklar)
 
